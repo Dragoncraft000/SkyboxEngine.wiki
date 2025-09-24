@@ -16,6 +16,12 @@ At the top you can define a custom message prefix to use for the plugin and togg
 This is the main section of the config and the place where you add all your skyboxes.  
 Each Skybox Entry consists of a name as well a minecraft namespaced item model key.
 
+The format for an entry is
+```yml
+skyboxRegistry:
+  skyboxname1:
+    skyboxId: modelnamespace:modelkey
+```
 
 
 
