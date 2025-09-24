@@ -45,3 +45,10 @@ skyboxRegistry:
 Here you can define a skybox that will always be active if no other is selected. This is optional and will do nothing if left empty.
 The value value should be the same as one of the skybox names defined in the skybox registry. 
 
+## Dimension Skyboxes
+
+If you want certain skyboxes to be always active while the player is in a specific dimension, you can add them here.
+Each dimension can have one associated skybox name.
+
+
+
