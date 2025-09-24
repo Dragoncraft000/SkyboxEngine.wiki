@@ -38,5 +38,5 @@ skyboxRegistry:
       encodePreciseTime: true
 ```
 
-`encodeTime` uses one color channel to allow for a maximum of 256 daytime values or one for a bit less than every 5 seconds.
-
+`encodeTime` Uses one color channel to allow for a maximum of 256 daytime values or one for a bit less than every 5 seconds.
+`encodePreciseTime` Uses two color channels instead to allow for much more precise time values. This will give you one tick precision in daytime.
