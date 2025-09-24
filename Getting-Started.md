@@ -60,11 +60,13 @@ dimensionSkyboxes:
   minecraft:overworld: texture
   minecraft:the_end: vortex
 ```
+Dimensions provided by a plugin or datapack work too, just replace the `minecraft` namespace with the plugin or datapack one.  
+The current dimension key can be viewed in the F3 screen.
 
 ## Biome Skyboxes
-Works the same way as dimension skyboxes but allows you to define a skybox for specfic biomes instead.
-Each key should be a valid biome key such as `minecraft:forest`.
-Biomes provided by a plugin or datapack work too, jsut replace the `minecraft` namespace with the plugin or datapack one.
-You can always view the biome key of your current biome in the F3 screen.
+Works the same way as dimension skyboxes but allows you to define a skybox for specfic biomes instead.  
+Each key should be a valid biome key such as `minecraft:forest`.  
+Similarly, Biomes provided by a plugin or datapack also work, just replace the `minecraft` namespace with the plugin or datapack one again.  
+You can also always view the biome key of your current biome in the F3 screen.
 
 
