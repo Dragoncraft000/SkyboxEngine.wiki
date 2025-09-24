@@ -1,0 +1,4 @@
+The latest build version of the plugin can be found on modrinth [SkyboxEngine](https://modrinth.com/plugin/skyboxengine/versions)
+Additionally, SkyboxEngine requires packetevents to run so you need to place that in your plugins folder too.
+
+The plugin will create a config file after the first start, this can be used to edit most of the plugin properties and register new skybox effects.
