@@ -16,7 +16,7 @@ At the top you can define a custom message prefix to use for the plugin and togg
 This is the main section of the config and the place where you add all your skyboxes.  
 Each Skybox Entry consists of a name as well a minecraft namespaced item model key.
 
-The format for an entry is
+The format for an entry is:
 ```yml
 skyboxRegistry:
   skyboxname1:
@@ -27,5 +27,16 @@ skyboxRegistry:
     skyboxId: packnamespace:modelkey3
 ```
 
+### Flags
+Flags allow you to define options for each skybox or enable some additional data that gets sent to the shader.
+This currently only supports daytime but more are planned.
+```yml
+skyboxRegistry:
+  skyboxname:
+    skyboxId: packnamespace:modelkey
+    flags:
+      encodePreciseTime: true
+```
 
+`encodeTime` uses one color channel to allow for a maximum of 256 daytime values or one for a bit less than every 5 seconds.
 
