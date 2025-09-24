@@ -61,3 +61,10 @@ dimensionSkyboxes:
   minecraft:the_end: vortex
 ```
 
+## Biome Skyboxes
+Works the same way as dimension skyboxes but allows you to define a skybox for specfic biomes instead.
+Each key should be a valid biome key such as `minecraft:forest`.
+Biomes provided by a plugin or datapack work too, jsut replace the `minecraft` namespace with the plugin or datapack one.
+You can always view the biome key of your current biome in the F3 screen.
+
+
