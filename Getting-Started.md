@@ -40,3 +40,8 @@ skyboxRegistry:
 
 `encodeTime` Uses one color channel to allow for a maximum of 256 daytime values or one for a bit less than every 5 seconds.
 `encodePreciseTime` Uses two color channels instead to allow for much more precise time values. This will give you one tick precision in daytime.
+
+## Default Skybox
+Here you can define a skybox that will always be active if no other is selected. This is optional and will do nothing if left empty.
+The value value should be the same as one of the skybox names defined in the skybox registry. 
+
