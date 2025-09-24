@@ -71,3 +71,5 @@ You can also always view the biome key of your current biome in the F3 screen.
 
 `biomeCheckInterval` Defines the Time in ticks between checking whether the player has entered a new biome.
 
+## Priorities
+This section allows you to change the priorities used by builtin functions such as biome skyboxes. You can usually leave these at the default values but can be useful when working with lots of skyboxes and different priorities. 
