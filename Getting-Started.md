@@ -49,6 +49,12 @@ The value value should be the same as one of the skybox names defined in the sky
 
 If you want certain skyboxes to be always active while the player is in a specific dimension, you can add them here.
 Each dimension can have one associated skybox name.
-
+The format is as follows:
+```yml
+dimensionSkyboxes:
+  dimensionnamespace:dimensionkey: skyboxname
+// Example from SkyboxTemplate
+  minecraft:the_end: vortex
+```
 
 
