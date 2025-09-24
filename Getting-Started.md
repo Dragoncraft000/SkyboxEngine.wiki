@@ -73,3 +73,4 @@ You can also always view the biome key of your current biome in the F3 screen.
 
 ## Priorities
 This section allows you to change the priorities used by builtin functions such as biome skyboxes. You can usually leave these at the default values but can be useful when working with lots of skyboxes and different priorities. 
+A smaller number means that the skybox will be shown above skyboxes with a higher number, 1 being the strongest possible priority.
