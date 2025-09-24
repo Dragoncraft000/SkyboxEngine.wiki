@@ -21,6 +21,10 @@ The format for an entry is
 skyboxRegistry:
   skyboxname1:
     skyboxId: modelnamespace:modelkey
+  skyboxname2:
+    skyboxId: modelnamespace:modelkey2
+  skyboxname3:
+    skyboxId: modelnamespace:modelkey3
 ```
 
 
