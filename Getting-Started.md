@@ -20,11 +20,11 @@ The format for an entry is
 ```yml
 skyboxRegistry:
   skyboxname1:
-    skyboxId: modelnamespace:modelkey
+    skyboxId: packnamespace:modelkey
   skyboxname2:
-    skyboxId: modelnamespace:modelkey2
+    skyboxId: packnamespace:modelkey2
   skyboxname3:
-    skyboxId: modelnamespace:modelkey3
+    skyboxId: packnamespace:modelkey3
 ```
 
 
