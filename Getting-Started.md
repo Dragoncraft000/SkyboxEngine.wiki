@@ -69,4 +69,5 @@ Each key should be a valid biome key such as `minecraft:forest`.
 Similarly, Biomes provided by a plugin or datapack also work, just replace the `minecraft` namespace with the plugin or datapack one again.  
 You can also always view the biome key of your current biome in the F3 screen.
 
+`biomeCheckInterval` Defines the Time in ticks between checking whether the player has entered a new biome.
 
