@@ -53,8 +53,11 @@ The format is as follows:
 ```yml
 dimensionSkyboxes:
   dimensionnamespace:dimensionkey: skyboxname
-// Example from SkyboxTemplate
+```
+This is an example from the SkyboxTemplate pack
+```yml
+dimensionSkyboxes:
+  minecraft:overworld: texture
   minecraft:the_end: vortex
 ```
-
 
