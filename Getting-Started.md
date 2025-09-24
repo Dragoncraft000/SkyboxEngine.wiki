@@ -7,3 +7,6 @@ Additionally, SkyboxEngine requires packetevents to run so you need to place tha
 ## Config
 
 The plugin will create a config file after the first start, this can be used to edit most of the plugin properties and register new skybox effects.
+
+### Prefix
+At the top you can define a custom message prefix to use for the plugin and toggle whether some debug messages are printed. The prefix supports Mini-Message formatting.
