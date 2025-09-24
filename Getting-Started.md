@@ -54,7 +54,7 @@ The format is as follows:
 dimensionSkyboxes:
   dimensionnamespace:dimensionkey: skyboxname
 ```
-This is an example from the SkyboxTemplate pack
+This is an example from the SkyboxTemplate pack:
 ```yml
 dimensionSkyboxes:
   minecraft:overworld: texture
