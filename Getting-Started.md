@@ -7,6 +7,7 @@ Additionally, SkyboxEngine requires packetevents to run so you need to place tha
 # Config
 
 The plugin will create a config file after the first start, this can be used to edit most of the plugin properties and register new skybox effects.
+On the first startup the config will include registered syboxes for all the effects from [SkyboxTemplate](https://github.com/Dragoncraft000/SkyboxTemplate).
 
 ## Prefix
 At the top you can define a custom message prefix to use for the plugin and toggle whether some debug messages are printed. The prefix supports Mini-Message formatting.
@@ -27,19 +28,25 @@ skyboxRegistry:
     skyboxId: packnamespace:modelkey3
 ```
 
-### Flags
-Flags allow you to define options for each skybox or enable some additional data that gets sent to the shader.
-This currently only supports daytime but more are planned.
+### Tint Providers
+Tint Providers allow you to enable some additional data that gets sent to the shader.
+
+**Currently Available Tint Providers**  
+`daytime` Uses two color channels to encode the current time in ticks since the start of the day. This will give you one tick precision in daytime.  
+`basic_daytime` *[Obsolete]* Uses just one color channel instead to allow for a maximum of 256 daytime values or one for a bit less than every 5 seconds.   
+`playerheight` Uses all three color channels to encode the precise player position accurate down to 0.01 blocks for values from y=-82.000 to y=82.000.
+`combined_time_height` Encodes both the basic daytime as well as a slightly less accurate player height into the tint color at once.
+
+More Tint Providers are planned and you can also define your own ones through the api.
+
+**Example Configuration:**
 ```yml
 skyboxRegistry:
   skyboxname:
     skyboxId: packnamespace:modelkey
-    flags:
+    tintProvider: daytime
       encodePreciseTime: true
 ```
-
-`encodeTime` Uses one color channel to allow for a maximum of 256 daytime values or one for a bit less than every 5 seconds.
-`encodePreciseTime` Uses two color channels instead to allow for much more precise time values. This will give you one tick precision in daytime.
 
 ## Default Skybox
 Here you can define a skybox that will always be active if no other is selected. This is optional and will do nothing if left empty.
